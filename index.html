@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merge Knight</title>
+<meta name="description" content="Merge Knight — a merge puzzle adventure. Gather gear for Sir Runken and save the kingdom.">
+<style>
+  :root {
+    --bg: #14110d;
+    --bg-glow: #3a2a14;
+    --text: #f3e9d2;
+    --muted: #b9a888;
+    --gold: #e0b453;
+    --gold-dark: #a97c25;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; }
+  body {
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background: radial-gradient(ellipse at 50% 35%, var(--bg-glow) 0%, var(--bg) 70%);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+  }
+  main { max-width: 560px; }
+  .crest {
+    width: 72px; height: 72px;
+    margin: 0 auto 24px;
+    color: var(--gold);
+  }
+  h1 {
+    font-size: clamp(2.6rem, 9vw, 4.5rem);
+    letter-spacing: 0.04em;
+    line-height: 1.05;
+    color: var(--gold);
+    text-shadow: 0 2px 0 #000, 0 0 24px rgba(224, 180, 83, 0.25);
+  }
+  .tagline {
+    margin-top: 16px;
+    font-size: clamp(1rem, 3.5vw, 1.2rem);
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .play {
+    display: inline-block;
+    margin-top: 36px;
+    padding: 16px 48px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--gold), var(--gold-dark));
+    color: #1d1408;
+    font: 700 1.25rem/1 system-ui, -apple-system, sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .play:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.6); }
+  .play:focus-visible { outline: 3px solid var(--text); outline-offset: 4px; }
+  footer {
+    margin-top: 48px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    opacity: 0.7;
+  }
+  footer a { color: inherit; }
+  footer a:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <svg class="crest" viewBox="0 0 64 64" aria-hidden="true">
+    <path fill="currentColor" d="M32 4 8 12v18c0 15 10 26 24 30 14-4 24-15 24-30V12L32 4Zm0 6 18 6v14c0 12-7.6 21-18 24.6C21.6 51 14 42 14 30V16l18-6Z"/>
+    <path fill="currentColor" d="M30 18h4v18h6v4h-6v8h-4v-8h-6v-4h6z"/>
+  </svg>
+  <h1>Merge Knight</h1>
+  <p class="tagline">You are a young squire, and your journey is only beginning.<br>Gather gear for Sir Runken and save the kingdom.</p>
+  <!-- TODO: set href to the App Store URL -->
+  <a class="play" href="" target="_blank" rel="noopener">Play</a>
+  <footer>Available on the App Store · <a href="support.html">Support</a></footer>
+</main>
+</body>
+</html>
